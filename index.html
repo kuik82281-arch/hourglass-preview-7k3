@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+<meta name="robots" content="noindex,nofollow" />
+<title>血沙漏</title>
+<style>
+  @font-face { font-family: Fraktur; src: url(./fonts/UnifrakturCook-700.woff2) format("woff2"); font-weight: 700; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #050406; overscroll-behavior: none; }
+  body { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  canvas { position: fixed; inset: 0; width: 100vw; height: 100dvh; display: block; touch-action: none; }
+  /* 加载时：一颗银色四芒星慢慢呼吸，画面好了就淡掉 */
+  #wait { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 22px; pointer-events: none; transition: opacity 1.2s; color: #b9bcc8; font: 13px/1.6 "Songti SC", "Noto Serif SC", SimSun, serif; }
+  #wait svg { width: 34px; fill: #e4e6ee; animation: br 2.4s ease-in-out infinite; }
+  #wait p { margin: 0; opacity: 0; transition: opacity .6s; } .fail #wait p { opacity: 1; } .fail #wait svg { animation: none; fill: #8d0f1c; }
+  .ready #wait { opacity: 0; } @keyframes br { 50% { transform: scale(.62) rotate(45deg); opacity: .45; } }
+</style>
+  <script type="module" crossorigin src="./assets/index-Bqs46Y11.js"></script>
+</head>
+<body>
+<canvas id="c" role="img" aria-label="黑铁哥特沙漏，玻璃里悬着圣心，血从心底流进下面的小教堂"></canvas>
+<div id="wait"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg><p>没有加载出来，刷新一下试试</p></div>
+<script>for (const k of ["error", "unhandledrejection"]) addEventListener(k, () => { const c = document.documentElement.classList; if (!c.contains("ready")) c.add("fail"); }, true);</script>
+</body>
+</html>
